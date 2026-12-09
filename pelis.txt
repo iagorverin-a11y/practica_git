@@ -4,3 +4,4 @@ peli2 <- Harry potter
 peli3 <- Matilda
 peli4 <- solo encasa
 peli5 <- rocky
+peli6 <- destino final
